@@ -1,0 +1,5 @@
+import Char3Chowla.Part1F3PolyAndTrinityCRT
+import Char3Chowla.Part2StepanovHasse
+import Char3Chowla.Part3AllMod3AndLagrangeBurgess
+import Char3Chowla.Part4UniversalBezoutStepanovWeil
+import Char3Chowla.Part5UnconditionalChar3ChowlaAndGoldbach
